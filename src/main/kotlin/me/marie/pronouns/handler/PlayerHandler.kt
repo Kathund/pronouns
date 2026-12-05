@@ -64,8 +64,6 @@ object PlayerHandler {
             comp,
             !renderState.isDiscrete,
             renderState.lightCoords,
-            //? if < 26.2
-            //renderState.distanceToCameraSq,
             cameraState,
         )
         poseStack.popPose()
@@ -87,7 +85,7 @@ object PlayerHandler {
         event.register("pronouns") {
             thenCallback("printcache") {
                 "Cached: ${PronounDbImpl.cache.size}, last request: ${PronounDbImpl.lastRequest.since().inWholeSeconds}s ago".sendPrefixed()
-                PronounDbImpl.cache.forEach { (uuid, data) ->
+                PronounDbImpl.cache.forEach { [uuid, data] ->
                     println("UUID: $uuid, Pronouns: ${data.pronouns.joinToString(", ")}, Decoration: ${data.decoration}, Cached for: ${data.since().inWholeSeconds} seconds")
                 }
             }

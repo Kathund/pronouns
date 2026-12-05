@@ -1,13 +1,13 @@
 [versions]
 fabricLoader = "0.20.1"
-fabricKt = "1.14.2+kotlin.2.4.21"
+fabricKt = "1.14.4+kotlin.2.5.0"
 loom = "1.19-SNAPSHOT"
 
 meowdding-ktmodules = "1.0.9"
-skyblockapi = "4.3.0"
-meowdding-lib = "4.3.3"
+skyblockapi = "4.3.4"
+meowdding-lib = "4.3.10"
 
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 ksp = "2.3.13"
 google-gson = "2.15.0"
 

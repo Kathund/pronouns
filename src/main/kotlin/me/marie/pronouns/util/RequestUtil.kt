@@ -10,7 +10,7 @@ import java.net.http.HttpRequest
 import java.net.http.HttpResponse
 
 object RequestUtil {
-    private val USER_AGENT = "PronounDBIntegrationMod/${Pronouns.version.friendlyString} (https://github.com/mariethepolarfox/pronouns)"
+    private val USER_AGENT = "PronounDBIntegrationMod/${Pronouns.version.friendlyString} (https://github.com/foxgirlmarie/pronouns)"
 
     val gson: Gson = GsonBuilder().create()
     private val client = HttpClient.newBuilder().build()
